@@ -1,0 +1,10 @@
+PORTAL DE AGENDAMENTOS
+
+Abra index.html no navegador. As páginas independentes ficam nas pastas:
+- biblioteca/index.html
+- laboratorio/index.html
+- chromebook/index.html
+- meus-agendamentos/index.html
+
+As reservas são demonstrativas e ficam salvas no armazenamento local do navegador.
+style.css e script.js estão incluídos para edição separada. Os HTML também carregam estilo e comportamento internamente para abrir corretamente quando extraídos do ZIP.
